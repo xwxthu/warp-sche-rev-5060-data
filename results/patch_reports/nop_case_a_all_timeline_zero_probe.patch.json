@@ -1,0 +1,1272 @@
+{
+  "changed_file_offsets_hex": [
+    "0x1f3d",
+    "0x1f4d",
+    "0x1f5d",
+    "0x1f6d",
+    "0x1f7d",
+    "0x1f8d",
+    "0x1f9d",
+    "0x1fad",
+    "0x1fbd",
+    "0x1fcd",
+    "0x1fdd",
+    "0x1fed",
+    "0x1ffd",
+    "0x200d",
+    "0x201d",
+    "0x202d",
+    "0x203d",
+    "0x204d",
+    "0x205d",
+    "0x206d",
+    "0x207d",
+    "0x208d",
+    "0x209d",
+    "0x20ad",
+    "0x20bd",
+    "0x20cd",
+    "0x20dd",
+    "0x20ed",
+    "0x20fd",
+    "0x210d",
+    "0x211d",
+    "0x212d",
+    "0x213d"
+  ],
+  "field_shift": 41,
+  "field_value": 0,
+  "field_width": 5,
+  "input": "/home/xiewx/CGGTY/experiments_fresh/2026-06-03-sm120-warp-scheduler/worker-129-paper-method-reproduction/run-work/figure4_nop_base.cubin",
+  "kernel": "figure4_timeline_probe",
+  "output": "/home/xiewx/CGGTY/experiments_fresh/2026-06-03-sm120-warp-scheduler/worker-129-paper-method-reproduction/run-work/nop_case_a_all_timeline_zero_probe.cubin",
+  "patch_rows": [
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f3d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f30",
+      "instruction_offset_hex": "0x00b0",
+      "kind": "clock",
+      "opcode_hex": "0x00000000001e7805",
+      "sample": 0,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f4d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f40",
+      "instruction_offset_hex": "0x00c0",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000097805",
+      "sample": 0,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f4d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f40",
+      "instruction_offset_hex": "0x00c0",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000097805",
+      "sample": 1,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f5d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f50",
+      "instruction_offset_hex": "0x00d0",
+      "kind": "filler",
+      "opcode_hex": "0x00000000001a7805",
+      "sample": 1,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f5d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f50",
+      "instruction_offset_hex": "0x00d0",
+      "kind": "clock",
+      "opcode_hex": "0x00000000001a7805",
+      "sample": 2,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f6d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f60",
+      "instruction_offset_hex": "0x00e0",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000187805",
+      "sample": 2,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f6d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f60",
+      "instruction_offset_hex": "0x00e0",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000187805",
+      "sample": 3,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f7d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f70",
+      "instruction_offset_hex": "0x00f0",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000167805",
+      "sample": 3,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f7d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f70",
+      "instruction_offset_hex": "0x00f0",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000167805",
+      "sample": 4,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f8d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f80",
+      "instruction_offset_hex": "0x0100",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000147805",
+      "sample": 4,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f8d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f80",
+      "instruction_offset_hex": "0x0100",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000147805",
+      "sample": 5,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f9d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f90",
+      "instruction_offset_hex": "0x0110",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000127805",
+      "sample": 5,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1f9d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1f90",
+      "instruction_offset_hex": "0x0110",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000127805",
+      "sample": 6,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1fad",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1fa0",
+      "instruction_offset_hex": "0x0120",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000107805",
+      "sample": 6,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1fad",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1fa0",
+      "instruction_offset_hex": "0x0120",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000107805",
+      "sample": 7,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1fbd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1fb0",
+      "instruction_offset_hex": "0x0130",
+      "kind": "filler",
+      "opcode_hex": "0x00000000000e7805",
+      "sample": 7,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1fbd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1fb0",
+      "instruction_offset_hex": "0x0130",
+      "kind": "clock",
+      "opcode_hex": "0x00000000000e7805",
+      "sample": 8,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1fcd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1fc0",
+      "instruction_offset_hex": "0x0140",
+      "kind": "filler",
+      "opcode_hex": "0x00000000000c7805",
+      "sample": 8,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1fcd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1fc0",
+      "instruction_offset_hex": "0x0140",
+      "kind": "clock",
+      "opcode_hex": "0x00000000000c7805",
+      "sample": 9,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1fdd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1fd0",
+      "instruction_offset_hex": "0x0150",
+      "kind": "filler",
+      "opcode_hex": "0x00000000000a7805",
+      "sample": 9,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1fdd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1fd0",
+      "instruction_offset_hex": "0x0150",
+      "kind": "clock",
+      "opcode_hex": "0x00000000000a7805",
+      "sample": 10,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1fed",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1fe0",
+      "instruction_offset_hex": "0x0160",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000087805",
+      "sample": 10,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1fed",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1fe0",
+      "instruction_offset_hex": "0x0160",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000087805",
+      "sample": 11,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1ffd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1ff0",
+      "instruction_offset_hex": "0x0170",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000067805",
+      "sample": 11,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x1ffd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x1ff0",
+      "instruction_offset_hex": "0x0170",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000067805",
+      "sample": 12,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x200d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2000",
+      "instruction_offset_hex": "0x0180",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000007805",
+      "sample": 12,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x200d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2000",
+      "instruction_offset_hex": "0x0180",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000007805",
+      "sample": 13,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x201d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2010",
+      "instruction_offset_hex": "0x0190",
+      "kind": "filler",
+      "opcode_hex": "0x00000000002d7805",
+      "sample": 13,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x201d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2010",
+      "instruction_offset_hex": "0x0190",
+      "kind": "clock",
+      "opcode_hex": "0x00000000002d7805",
+      "sample": 14,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x202d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2020",
+      "instruction_offset_hex": "0x01a0",
+      "kind": "filler",
+      "opcode_hex": "0x00000000002b7805",
+      "sample": 14,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x202d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2020",
+      "instruction_offset_hex": "0x01a0",
+      "kind": "clock",
+      "opcode_hex": "0x00000000002b7805",
+      "sample": 15,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x203d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2030",
+      "instruction_offset_hex": "0x01b0",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000297805",
+      "sample": 15,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x203d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2030",
+      "instruction_offset_hex": "0x01b0",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000297805",
+      "sample": 16,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x204d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2040",
+      "instruction_offset_hex": "0x01c0",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000277805",
+      "sample": 16,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x204d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2040",
+      "instruction_offset_hex": "0x01c0",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000277805",
+      "sample": 17,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x205d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2050",
+      "instruction_offset_hex": "0x01d0",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000257805",
+      "sample": 17,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x205d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2050",
+      "instruction_offset_hex": "0x01d0",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000257805",
+      "sample": 18,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x206d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2060",
+      "instruction_offset_hex": "0x01e0",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000237805",
+      "sample": 18,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x206d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2060",
+      "instruction_offset_hex": "0x01e0",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000237805",
+      "sample": 19,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x207d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2070",
+      "instruction_offset_hex": "0x01f0",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000217805",
+      "sample": 19,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x207d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2070",
+      "instruction_offset_hex": "0x01f0",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000217805",
+      "sample": 20,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x208d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2080",
+      "instruction_offset_hex": "0x0200",
+      "kind": "filler",
+      "opcode_hex": "0x00000000001f7805",
+      "sample": 20,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x208d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2080",
+      "instruction_offset_hex": "0x0200",
+      "kind": "clock",
+      "opcode_hex": "0x00000000001f7805",
+      "sample": 21,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x209d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2090",
+      "instruction_offset_hex": "0x0210",
+      "kind": "filler",
+      "opcode_hex": "0x00000000001d7805",
+      "sample": 21,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x209d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2090",
+      "instruction_offset_hex": "0x0210",
+      "kind": "clock",
+      "opcode_hex": "0x00000000001d7805",
+      "sample": 22,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20ad",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20a0",
+      "instruction_offset_hex": "0x0220",
+      "kind": "filler",
+      "opcode_hex": "0x00000000001b7805",
+      "sample": 22,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20ad",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20a0",
+      "instruction_offset_hex": "0x0220",
+      "kind": "clock",
+      "opcode_hex": "0x00000000001b7805",
+      "sample": 23,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20bd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20b0",
+      "instruction_offset_hex": "0x0230",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000197805",
+      "sample": 23,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20bd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20b0",
+      "instruction_offset_hex": "0x0230",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000197805",
+      "sample": 24,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20cd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20c0",
+      "instruction_offset_hex": "0x0240",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000177805",
+      "sample": 24,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20cd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20c0",
+      "instruction_offset_hex": "0x0240",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000177805",
+      "sample": 25,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20dd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20d0",
+      "instruction_offset_hex": "0x0250",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000157805",
+      "sample": 25,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20dd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20d0",
+      "instruction_offset_hex": "0x0250",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000157805",
+      "sample": 26,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20ed",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20e0",
+      "instruction_offset_hex": "0x0260",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000137805",
+      "sample": 26,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20ed",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20e0",
+      "instruction_offset_hex": "0x0260",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000137805",
+      "sample": 27,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20fd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20f0",
+      "instruction_offset_hex": "0x0270",
+      "kind": "filler",
+      "opcode_hex": "0x0000000000117805",
+      "sample": 27,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20fd",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20f0",
+      "instruction_offset_hex": "0x0270",
+      "kind": "clock",
+      "opcode_hex": "0x0000000000117805",
+      "sample": 28,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x210d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2100",
+      "instruction_offset_hex": "0x0280",
+      "kind": "filler",
+      "opcode_hex": "0x00000000000f7805",
+      "sample": 28,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x210d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2100",
+      "instruction_offset_hex": "0x0280",
+      "kind": "clock",
+      "opcode_hex": "0x00000000000f7805",
+      "sample": 29,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x211d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2110",
+      "instruction_offset_hex": "0x0290",
+      "kind": "filler",
+      "opcode_hex": "0x00000000000d7805",
+      "sample": 29,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x211d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2110",
+      "instruction_offset_hex": "0x0290",
+      "kind": "clock",
+      "opcode_hex": "0x00000000000d7805",
+      "sample": 30,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x212d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2120",
+      "instruction_offset_hex": "0x02a0",
+      "kind": "filler",
+      "opcode_hex": "0x00000000000b7805",
+      "sample": 30,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0xc0",
+      "after_control_hex": "0x000fc00000005000",
+      "after_field": 0,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x000fe20000005000",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x212d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2120",
+      "instruction_offset_hex": "0x02a0",
+      "kind": "clock",
+      "opcode_hex": "0x00000000000b7805",
+      "sample": 31,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    },
+    {
+      "after_byte5_hex": "0x40",
+      "after_control_hex": "0x000e400000000a00",
+      "after_field": 0,
+      "before_byte5_hex": "0x62",
+      "before_control_hex": "0x000e620000000a00",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x213d",
+      "changed_bits": [
+        41,
+        45
+      ],
+      "instruction_file_offset_hex": "0x2130",
+      "instruction_offset_hex": "0x02b0",
+      "kind": "filler",
+      "opcode_hex": "0x0000e000ff047b82",
+      "sample": 31,
+      "variant": "nop_case_a_all_timeline_zero_probe"
+    }
+  ],
+  "scope": "control word byte 5 only in localized figure4 timeline slots",
+  "second_field_value": null,
+  "target_count": 64,
+  "target_set": "all_timeline",
+  "text_section": {
+    "index": 17,
+    "name": ".text.figure4_timeline_probe",
+    "offset": 7808,
+    "size": 1664
+  },
+  "variant": "nop_case_a_all_timeline_zero_probe"
+}

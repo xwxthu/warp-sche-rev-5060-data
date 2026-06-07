@@ -1,0 +1,10 @@
+variant,source_shape,sample,kind,offset_hex,opcode_same,body_same_ignoring_control_class,before_class,after_class,before_disasm,after_disasm
+smdc03__single_warp0__field01,single,0,filler,0x00d0,True,True,trans1,WAIT1,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT1_END_GROUP ?BATCH_START;"
+smdc03__single_warp0__field04,single,0,filler,0x00d0,True,True,trans1,WAIT4,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT4_END_GROUP ?BATCH_START;"
+smdc03__single_warp0__field08,single,0,filler,0x00d0,True,True,trans1,WAIT8,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT8_END_GROUP ?BATCH_START;"
+smdc03__single_warp0__field12,single,0,filler,0x00d0,True,True,trans1,WAIT12,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT12_END_GROUP ?BATCH_START;"
+smdc03__single_warp0__field17,single,0,filler,0x00d0,True,True,trans1,trans1,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;"
+smdc04__g0_matched__field01,base,0,filler,0x00c0,True,True,trans1,WAIT1,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT1_END_GROUP ?BATCH_START;"
+smdc04__g0_matched__field04,base,0,filler,0x00c0,True,True,trans1,WAIT4,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT4_END_GROUP ?BATCH_START;"
+smdc04__g0_matched__field08,base,0,filler,0x00c0,True,True,trans1,WAIT8,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT8_END_GROUP ?BATCH_START;"
+smdc04__g0_matched__field17,base,0,filler,0x00c0,True,True,trans1,trans1,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;"

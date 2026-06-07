@@ -1,0 +1,6 @@
+variant,source_shape,sample,kind,offset_hex,opcode_same,body_same_ignoring_control_class,before_class,after_class,before_disasm,after_disasm
+smdc05_base_group_field01,base_group,0,filler,0x00c0,True,True,trans1,WAIT1,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT1_END_GROUP ?BATCH_START;"
+smdc05_base_group_field04,base_group,0,filler,0x00c0,True,True,trans1,WAIT4,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT4_END_GROUP ?BATCH_START;"
+smdc05_base_mask_field01,base_mask,0,filler,0x00f0,True,True,trans1,WAIT1,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT1_END_GROUP ?BATCH_START;"
+smdc06_pad_group_field01,pad_group,0,filler,0x00c0,True,True,trans1,WAIT1,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT1_END_GROUP ?BATCH_START;"
+smdc07_twofill_group_field01,twofill_group,0,filler,0x00c0,True,True,trans2,WAIT1,"IADD3 R41, PT, PT, R34.reuse, 0x120, RZ ?trans2;","IADD3 R41, PT, PT, R34, 0x120, RZ ?WAIT1_END_GROUP ?BATCH_START;"

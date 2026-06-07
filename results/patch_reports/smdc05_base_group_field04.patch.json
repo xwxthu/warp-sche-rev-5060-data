@@ -1,0 +1,44 @@
+{
+  "changed_file_offsets_hex": [
+    "0x20cd"
+  ],
+  "field_shift": 41,
+  "field_value": 4,
+  "field_width": 5,
+  "input": "/home/xiewx/CGGTY/experiments_fresh/2026-06-03-sm120-warp-scheduler/worker-142-same-method-controls-execution/run-work/base_group.cubin",
+  "kernel": "figure4_timeline_probe",
+  "output": "/home/xiewx/CGGTY/experiments_fresh/2026-06-03-sm120-warp-scheduler/worker-142-same-method-controls-execution/run-work/smdc05_base_group_field04.cubin",
+  "patch_rows": [
+    {
+      "after_byte5_hex": "0xc8",
+      "after_control_hex": "0x040fc80007ffe0ff",
+      "after_field": 4,
+      "before_byte5_hex": "0xe2",
+      "before_control_hex": "0x040fe20007ffe0ff",
+      "before_field": 17,
+      "byte5_file_offset_hex": "0x20cd",
+      "changed_bits": [
+        41,
+        43,
+        45
+      ],
+      "instruction_file_offset_hex": "0x20c0",
+      "instruction_offset_hex": "0x00c0",
+      "kind": "filler",
+      "opcode_hex": "0x00000120062e7810",
+      "sample": 0,
+      "variant": "smdc05_base_group_field04"
+    }
+  ],
+  "scope": "control word byte 5 only in localized figure4 timeline slots",
+  "second_field_value": null,
+  "target_count": 1,
+  "target_set": "second_instruction",
+  "text_section": {
+    "index": 17,
+    "name": ".text.figure4_timeline_probe",
+    "offset": 8192,
+    "size": 2432
+  },
+  "variant": "smdc05_base_group_field04"
+}

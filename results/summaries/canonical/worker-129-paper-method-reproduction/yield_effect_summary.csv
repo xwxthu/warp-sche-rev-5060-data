@@ -1,0 +1,8 @@
+variant,trials,first_warp_counts,median_rank_same_warp_i01,median_other_i00_before_same_i01,other_i00_before_same_i01_counts,median_delta_same_warp_i01,second_before_field,second_after_field,second_changed_bits,second_before_byte5,second_after_byte5,example_first4_counts,example_first8_counts
+base_compiler_controls,64,{12: 64},2.0,1.0,{1: 64},7.0,,,[],,,{'W12:I00 W8:I00 W12:I01 W12:I02': 64},{'W12:I00 W8:I00 W12:I01 W12:I02 W12:I03 W12:I04 W12:I05 W12:I06': 64}
+case_a_all_timeline_zero_raw_probe,64,{0: 64},4.0,3.0,{3: 64},68.0,17,0,"[41, 45]",0xe2,0xc0,{'W0:I00 W4:I00 W8:I00 W12:I00': 64},{'W0:I00 W4:I00 W8:I00 W12:I00 W0:I01 W8:I01 W12:I01 W4:I01': 64}
+case_a_clock_zero_controls,64,{0: 64},4.0,3.0,{3: 64},61.0,,,[],,,{'W0:I00 W4:I00 W8:I00 W12:I00': 64},{'W0:I00 W4:I00 W8:I00 W12:I00 W0:I01 W8:I01 W12:I01 W4:I01': 64}
+case_b_second_wait4,64,{12: 64},3.0,2.0,{2: 64},11.0,17,4,"[41, 43, 45]",0xe2,0xc8,{'W12:I00 W8:I00 W4:I00 W12:I01': 64},{'W12:I00 W8:I00 W4:I00 W12:I01 W12:I02 W12:I03 W12:I04 W12:I05': 64}
+case_c_second_field17_no_yield_control,64,{12: 64},2.0,1.0,{1: 64},7.0,17,17,[],0xe2,0xe2,{'W12:I00 W8:I00 W12:I01 W12:I02': 64},{'W12:I00 W8:I00 W12:I01 W12:I02 W12:I03 W12:I04 W12:I05 W12:I06': 64}
+case_c_second_field1_yield_candidate,64,{12: 64},3.0,2.0,{2: 64},11.0,17,1,[45],0xe2,0xc2,{'W12:I00 W8:I00 W4:I00 W12:I01': 64},{'W12:I00 W8:I00 W4:I00 W12:I01 W12:I02 W12:I03 W12:I04 W12:I05': 64}
+nop_case_a_all_timeline_zero_probe,64,{0: 64},4.0,3.0,{3: 64},34.0,17,0,"[41, 45]",0xe2,0xc0,{'W0:I00 W4:I00 W8:I00 W12:I00': 64},{'W0:I00 W4:I00 W8:I00 W12:I00 W0:I01 W4:I01 W8:I01 W12:I01': 64}

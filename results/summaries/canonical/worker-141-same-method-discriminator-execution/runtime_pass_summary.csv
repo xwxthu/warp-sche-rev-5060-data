@@ -1,0 +1,10 @@
+variant,phase,field,runtime_status,bad_trials,checksum_mismatch,scope_ok,opcode_same,body_same_ignoring_control_class,after_class
+smdc03__single_warp0__field01,SMDC03,1,pass,0,0,True,True,True,WAIT1
+smdc03__single_warp0__field04,SMDC03,4,pass,0,0,True,True,True,WAIT4
+smdc03__single_warp0__field08,SMDC03,8,pass,0,0,True,True,True,WAIT8
+smdc03__single_warp0__field12,SMDC03,12,pass,0,0,True,True,True,WAIT12
+smdc03__single_warp0__field17,SMDC03,17,pass,0,0,True,True,True,trans1
+smdc04__g0_matched__field01,SMDC04,1,pass,0,0,True,True,True,WAIT1
+smdc04__g0_matched__field04,SMDC04,4,pass,0,0,True,True,True,WAIT4
+smdc04__g0_matched__field08,SMDC04,8,pass,0,0,True,True,True,WAIT8
+smdc04__g0_matched__field17,SMDC04,17,pass,0,0,True,True,True,trans1

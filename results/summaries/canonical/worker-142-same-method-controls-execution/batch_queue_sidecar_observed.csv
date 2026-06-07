@@ -1,0 +1,2 @@
+variant,attempted,batch_queue_test
+smdc08_long256_field01,yes,compare short-window field1/field4/prewarm/padding with long-run bursts and ?BATCH_START control annotations

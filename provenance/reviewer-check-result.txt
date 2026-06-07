@@ -1,0 +1,20 @@
+REVIEW_STATUS=OK
+CHECK_DATE=2026-06-06 CST +0800
+SCOPE=experiment-data-archive-2026-06-06 local archive integrity, data-only repair check, and final naming cleanup
+
+Checks performed:
+- Required top-level files/directories exist: README.zh.md, methods/, code/, sass/, results/, provenance/.
+- No provenance/source_snapshots/ or original report snapshot directory remains in the archive.
+- results/summaries/ has a single canonical child: results/summaries/canonical/.
+- results/ contains no reviewer/process verdict files matching reviewer, secondary, supervisor-reviewer, final_stop_rule, prediction_manifest, command_manifest, or method_boundary.
+- W142 main summary files are observed-only CSVs: static_activation_token_control_observed.csv, frontend_layout_control_observed.csv, measurement_reconstruction_control_observed.csv, long_run_service_tail_observed.csv, batch_queue_sidecar_observed.csv, timeline_reconstruction_audit_observed.csv.
+- results/experiment_index.csv paths exist; all W142 summary_source entries point to *_observed.csv files.
+- W129 key_observed_stats does not contain example_order_0 or ellipsis-truncated sequences.
+- Canonical summaries do not contain interpretation, policy, supported_local, Youngest, winner, run_line, CGGTY, Yield-like, or WAIT4-class content.
+- archive_file_manifest.txt entries exist and manifests do not reference deleted stale source_snapshots/reviewer/secondary/final_stop_rule/case_evidence_matrix/method_mapping/hash_inventory files.
+- Final naming cleanup check: old internal rotation naming text is absent from the archive.
+
+Remaining data gaps recorded in README.zh.md:
+- W129 Figure 4(a) raw all-zero has runtime and patch-scope/timeline data, but patched field0 IADD3 filler is not fully decoded by CUDA 12.8 nvdisasm.
+- No hardware-internal per-cycle issue trace is available; the archive contains CLOCK-derived timelines.
+- Cubin binaries, launcher binaries, and run scripts are referenced by original paths, not copied into the archive.

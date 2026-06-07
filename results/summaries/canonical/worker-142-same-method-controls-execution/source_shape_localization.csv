@@ -1,0 +1,5 @@
+source_shape,active_mode,declared_control,localized_samples,clock_slots,iadd3_marker_filler_slots,all_filler_adjacent,first_clock_offset,first_filler_offset,source_shape_status
+base_group,0,mod4 groups,32,32,32,False,0x00b0,0x00c0,pass
+base_mask,2,explicit active mask,32,32,32,False,0x00e0,0x00f0,pass
+pad_group,0,same route with source padding prelude,32,32,32,False,0x00b0,0x00c0,pass
+twofill_group,0,same route with one extra independent filler after each CLOCK/filler pair,32,32,32,False,0x00b0,0x00c0,pass

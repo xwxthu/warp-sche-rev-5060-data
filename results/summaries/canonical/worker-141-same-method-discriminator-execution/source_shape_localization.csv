@@ -1,0 +1,3 @@
+source_shape,status,kernel,active_mode,selector,active_warps,localized_samples,clock_slots,iadd3_marker_filler_slots,all_filler_adjacent,first_clock_offset,first_filler_offset,source_shape_status
+base,localized,figure4_timeline_probe,0,0,0/4/8/12,32,32,32,False,0x00b0,0x00c0,pass
+single,localized,figure4_timeline_probe,1,0,0,32,32,32,False,0x00c0,0x00d0,pass

@@ -1,0 +1,6 @@
+variant,source_shape,same_size,changed_count,expected_changed_count,changed_offsets_hex,expected_offsets_hex,scope_ok,target_count,target_set,field_value,field28_absent
+smdc05_base_group_field01,base_group,True,1,1,0x20cd,0x20cd,True,1,second_instruction,1,True
+smdc05_base_group_field04,base_group,True,1,1,0x20cd,0x20cd,True,1,second_instruction,4,True
+smdc05_base_mask_field01,base_mask,True,1,1,0x217d,0x217d,True,1,second_instruction,1,True
+smdc06_pad_group_field01,pad_group,True,1,1,0x214d,0x214d,True,1,second_instruction,1,True
+smdc07_twofill_group_field01,twofill_group,True,1,1,0x294d,0x294d,True,1,second_instruction,1,True

@@ -1,0 +1,6 @@
+control_id,variant,frontend_control,dominant_first_warp,dominant_first4,median_span,median_max_gap,first_warp_changed_vs_base,gap_structure_changed_vs_base
+cold_baseline_g0,smdc05_rotate_g0_field01,cold_base,12,W12:I00 W8:I00 W4:I00 W12:I01,420.0,149.0,False,False
+warm_repeat_g0,smdc06_warm_repeat_field01,warm_repeat,12,W12:I00 W8:I00 W4:I00 W12:I01,420.0,149.0,False,False
+prewarm8_g0,smdc06_prewarm8_field01,prewarm,12,W12:I00 W8:I00 W4:I00 W12:I01,420.0,149.0,False,False
+padding_source_layout_g0,smdc06_pad_group_field01,padding_source_layout,12,W12:I00 W8:I00 W4:I00 W12:I01,420.0,149.0,False,False
+entry_depth,not_run,entry_depth,,,,,,

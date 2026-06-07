@@ -1,0 +1,100 @@
+variant,sample,kind,offset_hex,opcode_same,body_same_ignoring_control_class,before_class,after_class,before_disasm,after_disasm
+case_a_all_timeline_zero_raw_probe,0,clock,0x00b0,False,False,WAIT3,missing,"CS2R.32 R0, SR_CLOCKLO ?WAIT3_END_GROUP;",
+case_a_all_timeline_zero_raw_probe,0,filler,0x00c0,False,False,trans1,missing,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,1,clock,0x00d0,False,False,trans1,missing,"CS2R.32 R19, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,1,filler,0x00e0,False,False,trans1,missing,"IADD3 R48, PT, PT, R6.reuse, 0x121, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,2,clock,0x00f0,False,False,trans1,missing,"CS2R.32 R17, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,2,filler,0x0100,False,False,trans1,missing,"IADD3 R50, PT, PT, R6.reuse, 0x122, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,3,clock,0x0110,False,False,trans1,missing,"CS2R.32 R15, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,3,filler,0x0120,False,False,trans1,missing,"IADD3 R52, PT, PT, R6.reuse, 0x123, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,4,clock,0x0130,False,False,trans1,missing,"CS2R.32 R13, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,4,filler,0x0140,False,False,trans1,missing,"IADD3 R54, PT, PT, R6.reuse, 0x124, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,5,clock,0x0150,False,False,trans1,missing,"CS2R.32 R11, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,5,filler,0x0160,False,False,trans1,missing,"IADD3 R56, PT, PT, R6.reuse, 0x125, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,6,clock,0x0170,False,False,trans1,missing,"CS2R.32 R9, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,6,filler,0x0180,False,False,trans1,missing,"IADD3 R58, PT, PT, R6.reuse, 0x126, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,7,clock,0x0190,False,False,trans1,missing,"CS2R.32 R21, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,7,filler,0x01a0,False,False,trans1,missing,"IADD3 R60, PT, PT, R6.reuse, 0x127, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,8,clock,0x01b0,False,False,trans1,missing,"CS2R.32 R23, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,8,filler,0x01c0,False,False,trans1,missing,"IADD3 R62, PT, PT, R6.reuse, 0x128, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,9,clock,0x01d0,False,False,trans1,missing,"CS2R.32 R25, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,9,filler,0x01e0,False,False,trans1,missing,"IADD3 R44, PT, PT, R6.reuse, 0x129, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,10,clock,0x01f0,False,False,trans1,missing,"CS2R.32 R27, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,10,filler,0x0200,False,False,trans1,missing,"IADD3 R42, PT, PT, R6.reuse, 0x12a, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,11,clock,0x0210,False,False,trans1,missing,"CS2R.32 R29, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,11,filler,0x0220,False,False,trans1,missing,"IADD3 R40, PT, PT, R6.reuse, 0x12b, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,12,clock,0x0230,False,False,trans1,missing,"CS2R.32 R31, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,12,filler,0x0240,False,False,trans1,missing,"IADD3 R38, PT, PT, R6.reuse, 0x12c, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,13,clock,0x0250,False,False,trans1,missing,"CS2R.32 R33, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,13,filler,0x0260,False,False,trans1,missing,"IADD3 R36, PT, PT, R6.reuse, 0x12d, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,14,clock,0x0270,False,False,trans1,missing,"CS2R.32 R35, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,14,filler,0x0280,False,False,trans1,missing,"IADD3 R34, PT, PT, R6.reuse, 0x12e, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,15,clock,0x0290,False,False,trans1,missing,"CS2R.32 R37, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,15,filler,0x02a0,False,False,trans1,missing,"IADD3 R32, PT, PT, R6.reuse, 0x12f, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,16,clock,0x02b0,False,False,trans1,missing,"CS2R.32 R39, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,16,filler,0x02c0,False,False,trans1,missing,"IADD3 R30, PT, PT, R6.reuse, 0x130, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,17,clock,0x02d0,False,False,trans1,missing,"CS2R.32 R41, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,17,filler,0x02e0,False,False,trans1,missing,"IADD3 R28, PT, PT, R6.reuse, 0x131, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,18,clock,0x02f0,False,False,trans1,missing,"CS2R.32 R43, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,18,filler,0x0300,False,False,trans1,missing,"IADD3 R26, PT, PT, R6.reuse, 0x132, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,19,clock,0x0310,False,False,trans1,missing,"CS2R.32 R45, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,19,filler,0x0320,False,False,trans1,missing,"IADD3 R24, PT, PT, R6.reuse, 0x133, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,20,clock,0x0330,False,False,trans1,missing,"CS2R.32 R47, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,20,filler,0x0340,False,False,trans1,missing,"IADD3 R22, PT, PT, R6.reuse, 0x134, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,21,clock,0x0350,False,False,trans1,missing,"CS2R.32 R49, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,21,filler,0x0360,False,False,trans1,missing,"IADD3 R20, PT, PT, R6.reuse, 0x135, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,22,clock,0x0370,False,False,trans1,missing,"CS2R.32 R51, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,22,filler,0x0380,False,False,trans1,missing,"IADD3 R18, PT, PT, R6.reuse, 0x136, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,23,clock,0x0390,False,False,trans1,missing,"CS2R.32 R53, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,23,filler,0x03a0,False,False,trans1,missing,"IADD3 R3, PT, PT, R6.reuse, 0x137, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,24,clock,0x03b0,False,False,trans1,missing,"CS2R.32 R55, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,24,filler,0x03c0,False,False,trans1,missing,"IADD3 R2, PT, PT, R6.reuse, 0x138, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,25,clock,0x03d0,False,False,trans1,missing,"CS2R.32 R57, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,25,filler,0x03e0,False,False,trans1,missing,"IADD3 R10, PT, PT, R6.reuse, 0x139, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,26,clock,0x03f0,False,False,trans1,missing,"CS2R.32 R59, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,26,filler,0x0400,False,False,trans1,missing,"IADD3 R16, PT, PT, R6.reuse, 0x13a, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,27,clock,0x0410,False,False,trans1,missing,"CS2R.32 R61, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,27,filler,0x0420,False,False,trans1,missing,"IADD3 R14, PT, PT, R6.reuse, 0x13b, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,28,clock,0x0430,False,False,trans1,missing,"CS2R.32 R63, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,28,filler,0x0440,False,False,trans1,missing,"IADD3 R12, PT, PT, R6.reuse, 0x13c, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,29,clock,0x0450,False,False,trans1,missing,"CS2R.32 R65, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,29,filler,0x0460,False,False,trans1,missing,"IADD3 R8, PT, PT, R6.reuse, 0x13d, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,30,clock,0x0470,False,False,trans1,missing,"CS2R.32 R67, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,30,filler,0x0480,False,False,trans1,missing,"IADD3 R4, PT, PT, R6, 0x13e, RZ ?trans1;",
+case_a_all_timeline_zero_raw_probe,31,clock,0x0490,False,False,trans1,missing,"CS2R.32 R69, SR_CLOCKLO ?trans1;",
+case_a_all_timeline_zero_raw_probe,31,filler,0x0590,False,False,trans2,missing,"IADD3 R10, PT, PT, R6.reuse, 0x13f, RZ ?trans2;",
+case_a_clock_zero_controls,0,clock,0x00b0,True,True,WAIT3,none,"CS2R.32 R0, SR_CLOCKLO ?WAIT3_END_GROUP;","CS2R.32 R0, SR_CLOCKLO;"
+case_a_clock_zero_controls,1,clock,0x00d0,True,True,trans1,none,"CS2R.32 R19, SR_CLOCKLO ?trans1;","CS2R.32 R19, SR_CLOCKLO;"
+case_a_clock_zero_controls,2,clock,0x00f0,True,True,trans1,none,"CS2R.32 R17, SR_CLOCKLO ?trans1;","CS2R.32 R17, SR_CLOCKLO;"
+case_a_clock_zero_controls,3,clock,0x0110,True,True,trans1,none,"CS2R.32 R15, SR_CLOCKLO ?trans1;","CS2R.32 R15, SR_CLOCKLO;"
+case_a_clock_zero_controls,4,clock,0x0130,True,True,trans1,none,"CS2R.32 R13, SR_CLOCKLO ?trans1;","CS2R.32 R13, SR_CLOCKLO;"
+case_a_clock_zero_controls,5,clock,0x0150,True,True,trans1,none,"CS2R.32 R11, SR_CLOCKLO ?trans1;","CS2R.32 R11, SR_CLOCKLO;"
+case_a_clock_zero_controls,6,clock,0x0170,True,True,trans1,none,"CS2R.32 R9, SR_CLOCKLO ?trans1;","CS2R.32 R9, SR_CLOCKLO;"
+case_a_clock_zero_controls,7,clock,0x0190,True,True,trans1,none,"CS2R.32 R21, SR_CLOCKLO ?trans1;","CS2R.32 R21, SR_CLOCKLO;"
+case_a_clock_zero_controls,8,clock,0x01b0,True,True,trans1,none,"CS2R.32 R23, SR_CLOCKLO ?trans1;","CS2R.32 R23, SR_CLOCKLO;"
+case_a_clock_zero_controls,9,clock,0x01d0,True,True,trans1,none,"CS2R.32 R25, SR_CLOCKLO ?trans1;","CS2R.32 R25, SR_CLOCKLO;"
+case_a_clock_zero_controls,10,clock,0x01f0,True,True,trans1,none,"CS2R.32 R27, SR_CLOCKLO ?trans1;","CS2R.32 R27, SR_CLOCKLO;"
+case_a_clock_zero_controls,11,clock,0x0210,True,True,trans1,none,"CS2R.32 R29, SR_CLOCKLO ?trans1;","CS2R.32 R29, SR_CLOCKLO;"
+case_a_clock_zero_controls,12,clock,0x0230,True,True,trans1,none,"CS2R.32 R31, SR_CLOCKLO ?trans1;","CS2R.32 R31, SR_CLOCKLO;"
+case_a_clock_zero_controls,13,clock,0x0250,True,True,trans1,none,"CS2R.32 R33, SR_CLOCKLO ?trans1;","CS2R.32 R33, SR_CLOCKLO;"
+case_a_clock_zero_controls,14,clock,0x0270,True,True,trans1,none,"CS2R.32 R35, SR_CLOCKLO ?trans1;","CS2R.32 R35, SR_CLOCKLO;"
+case_a_clock_zero_controls,15,clock,0x0290,True,True,trans1,none,"CS2R.32 R37, SR_CLOCKLO ?trans1;","CS2R.32 R37, SR_CLOCKLO;"
+case_a_clock_zero_controls,16,clock,0x02b0,True,True,trans1,none,"CS2R.32 R39, SR_CLOCKLO ?trans1;","CS2R.32 R39, SR_CLOCKLO;"
+case_a_clock_zero_controls,17,clock,0x02d0,True,True,trans1,none,"CS2R.32 R41, SR_CLOCKLO ?trans1;","CS2R.32 R41, SR_CLOCKLO;"
+case_a_clock_zero_controls,18,clock,0x02f0,True,True,trans1,none,"CS2R.32 R43, SR_CLOCKLO ?trans1;","CS2R.32 R43, SR_CLOCKLO;"
+case_a_clock_zero_controls,19,clock,0x0310,True,True,trans1,none,"CS2R.32 R45, SR_CLOCKLO ?trans1;","CS2R.32 R45, SR_CLOCKLO;"
+case_a_clock_zero_controls,20,clock,0x0330,True,True,trans1,none,"CS2R.32 R47, SR_CLOCKLO ?trans1;","CS2R.32 R47, SR_CLOCKLO;"
+case_a_clock_zero_controls,21,clock,0x0350,True,True,trans1,none,"CS2R.32 R49, SR_CLOCKLO ?trans1;","CS2R.32 R49, SR_CLOCKLO;"
+case_a_clock_zero_controls,22,clock,0x0370,True,True,trans1,none,"CS2R.32 R51, SR_CLOCKLO ?trans1;","CS2R.32 R51, SR_CLOCKLO;"
+case_a_clock_zero_controls,23,clock,0x0390,True,True,trans1,none,"CS2R.32 R53, SR_CLOCKLO ?trans1;","CS2R.32 R53, SR_CLOCKLO;"
+case_a_clock_zero_controls,24,clock,0x03b0,True,True,trans1,none,"CS2R.32 R55, SR_CLOCKLO ?trans1;","CS2R.32 R55, SR_CLOCKLO;"
+case_a_clock_zero_controls,25,clock,0x03d0,True,True,trans1,none,"CS2R.32 R57, SR_CLOCKLO ?trans1;","CS2R.32 R57, SR_CLOCKLO;"
+case_a_clock_zero_controls,26,clock,0x03f0,True,True,trans1,none,"CS2R.32 R59, SR_CLOCKLO ?trans1;","CS2R.32 R59, SR_CLOCKLO;"
+case_a_clock_zero_controls,27,clock,0x0410,True,True,trans1,none,"CS2R.32 R61, SR_CLOCKLO ?trans1;","CS2R.32 R61, SR_CLOCKLO;"
+case_a_clock_zero_controls,28,clock,0x0430,True,True,trans1,none,"CS2R.32 R63, SR_CLOCKLO ?trans1;","CS2R.32 R63, SR_CLOCKLO;"
+case_a_clock_zero_controls,29,clock,0x0450,True,True,trans1,none,"CS2R.32 R65, SR_CLOCKLO ?trans1;","CS2R.32 R65, SR_CLOCKLO;"
+case_a_clock_zero_controls,30,clock,0x0470,True,True,trans1,none,"CS2R.32 R67, SR_CLOCKLO ?trans1;","CS2R.32 R67, SR_CLOCKLO;"
+case_a_clock_zero_controls,31,clock,0x0490,True,True,trans1,none,"CS2R.32 R69, SR_CLOCKLO ?trans1;","CS2R.32 R69, SR_CLOCKLO;"
+case_b_second_wait4,0,filler,0x00c0,True,True,trans1,WAIT4,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT4_END_GROUP ?BATCH_START;"
+case_c_second_field17_no_yield_control,0,filler,0x00c0,True,True,trans1,trans1,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;"
+case_c_second_field1_yield_candidate,0,filler,0x00c0,True,True,trans1,WAIT1,"IADD3 R46, PT, PT, R6.reuse, 0x120, RZ ?trans1;","IADD3 R46, PT, PT, R6, 0x120, RZ ?WAIT1_END_GROUP ?BATCH_START;"

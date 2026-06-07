@@ -1,0 +1,10 @@
+variant,phase,source_shape,target_set,target_count,sample,kind,instruction_offset_hex,byte5_file_offset_hex,before_field,after_field,before_byte5_hex,after_byte5_hex,changed_bits,field28_absent
+smdc03__single_warp0__field01,SMDC03,single,second_instruction,1,0,filler,0x00d0,0x20dd,17,1,0xe2,0xc2,[45],True
+smdc03__single_warp0__field04,SMDC03,single,second_instruction,1,0,filler,0x00d0,0x20dd,17,4,0xe2,0xc8,"[41, 43, 45]",True
+smdc03__single_warp0__field08,SMDC03,single,second_instruction,1,0,filler,0x00d0,0x20dd,17,8,0xe2,0xd0,"[41, 44, 45]",True
+smdc03__single_warp0__field12,SMDC03,single,second_instruction,1,0,filler,0x00d0,0x20dd,17,12,0xe2,0xd8,"[41, 43, 44, 45]",True
+smdc03__single_warp0__field17,SMDC03,single,second_instruction,1,0,filler,0x00d0,0x20dd,17,17,0xe2,0xe2,[],True
+smdc04__g0_matched__field01,SMDC04,base,second_instruction,1,0,filler,0x00c0,0x20cd,17,1,0xe2,0xc2,[45],True
+smdc04__g0_matched__field04,SMDC04,base,second_instruction,1,0,filler,0x00c0,0x20cd,17,4,0xe2,0xc8,"[41, 43, 45]",True
+smdc04__g0_matched__field08,SMDC04,base,second_instruction,1,0,filler,0x00c0,0x20cd,17,8,0xe2,0xd0,"[41, 44, 45]",True
+smdc04__g0_matched__field17,SMDC04,base,second_instruction,1,0,filler,0x00c0,0x20cd,17,17,0xe2,0xe2,[],True

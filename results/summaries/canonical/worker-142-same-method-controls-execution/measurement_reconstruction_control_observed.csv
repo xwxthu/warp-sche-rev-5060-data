@@ -1,0 +1,9 @@
+variant,measurement_shape,reconstruction,sample_filter,dominant_first_warp,dominant_first4,median_span,per_trial_phase_counts
+smdc05_rotate_g0_field01,base,clock_delta,all,12,W12:I00 W8:I00 W4:I00 W12:I01,420.0,{'first_warp_mod4_0': 64}
+smdc05_rotate_g0_field01,base,clock_delta,even_samples,12,W12:I00 W8:I00 W4:I00 W12:I02,418.0,{'first_warp_mod4_0': 64}
+smdc05_rotate_g0_field01,base,sample_then_clock,all,12,W12:I00 W8:I00 W4:I00 W0:I00,420.0,{'first_warp_mod4_0': 64}
+smdc05_rotate_g0_field01,base,warp_then_clock,all,0,W0:I00 W0:I01 W0:I02 W0:I03,-4.0,{'first_warp_mod4_0': 64}
+smdc07_twofill_group_field01,two_filler_shape,clock_delta,all,12,W12:I00 W8:I00 W4:I00 W12:I01,735.0,{'first_warp_mod4_0': 64}
+smdc07_twofill_group_field01,two_filler_shape,clock_delta,even_samples,12,W12:I00 W8:I00 W4:I00 W12:I02,729.0,{'first_warp_mod4_0': 64}
+smdc07_twofill_group_field01,two_filler_shape,sample_then_clock,all,12,W12:I00 W8:I00 W4:I00 W0:I00,735.0,{'first_warp_mod4_0': 64}
+smdc07_twofill_group_field01,two_filler_shape,warp_then_clock,all,0,W0:I00 W0:I01 W0:I02 W0:I03,110.0,{'first_warp_mod4_0': 64}

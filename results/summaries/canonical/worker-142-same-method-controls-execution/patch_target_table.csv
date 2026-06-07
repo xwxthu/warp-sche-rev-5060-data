@@ -1,0 +1,6 @@
+variant,source_shape,target_set,sample,instruction_offset_hex,byte5_file_offset_hex,before_field,after_field,field28_absent
+smdc05_base_group_field01,base_group,second_instruction,0,0x00c0,0x20cd,17,1,True
+smdc05_base_group_field04,base_group,second_instruction,0,0x00c0,0x20cd,17,4,True
+smdc05_base_mask_field01,base_mask,second_instruction,0,0x00f0,0x217d,17,1,True
+smdc06_pad_group_field01,pad_group,second_instruction,0,0x00c0,0x214d,17,1,True
+smdc07_twofill_group_field01,twofill_group,second_instruction,0,0x00c0,0x294d,18,1,True

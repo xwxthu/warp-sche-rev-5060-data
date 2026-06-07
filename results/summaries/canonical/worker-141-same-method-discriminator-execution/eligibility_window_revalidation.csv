@@ -1,0 +1,6 @@
+variant,field,runtime_status,bad_trials,checksum_mismatch,median_delta_same_warp_i01,normalized_delta_vs_field17,median_rank_same_warp_i01
+smdc03__single_warp0__field17,17,pass,0,0,5.0,0.0,1.0
+smdc03__single_warp0__field01,1,pass,0,0,6.0,1.0,1.0
+smdc03__single_warp0__field04,4,pass,0,0,8.0,3.0,1.0
+smdc03__single_warp0__field08,8,pass,0,0,12.0,7.0,1.0
+smdc03__single_warp0__field12,12,pass,0,0,16.0,11.0,1.0

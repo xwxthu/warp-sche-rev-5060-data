@@ -1,0 +1,5 @@
+variant,field,trials,first_warp_counts,dominant_first4,dominant_first4_count,dominant_first8,dominant_first8_count,median_span,median_rank_same_warp_i01,median_delta_same_warp_i01,median_other_i00_before_same_i01,other_i00_before_same_i01_counts,median_max_gap,per_trial_phase_counts
+smdc04__g0_matched__field17,17,64,{12: 64},W12:I00 W8:I00 W12:I01 W12:I02,64,W12:I00 W8:I00 W12:I01 W12:I02 W12:I03 W12:I04 W12:I05 W12:I06,64,275.0,2.0,7.0,1.0,{1: 64},13.0,{'first_warp_mod4_0': 64}
+smdc04__g0_matched__field01,1,64,{12: 64},W12:I00 W8:I00 W4:I00 W12:I01,64,W12:I00 W8:I00 W4:I00 W12:I01 W12:I02 W12:I03 W12:I04 W12:I05,64,420.0,3.0,11.0,2.0,{2: 64},149.0,{'first_warp_mod4_0': 64}
+smdc04__g0_matched__field04,4,64,{12: 64},W12:I00 W8:I00 W4:I00 W12:I01,64,W12:I00 W8:I00 W4:I00 W12:I01 W12:I02 W12:I03 W12:I04 W12:I05,64,421.0,3.0,11.0,2.0,{2: 64},149.0,{'first_warp_mod4_0': 64}
+smdc04__g0_matched__field08,8,64,{12: 64},W12:I00 W8:I00 W4:I00 W0:I00,64,W12:I00 W8:I00 W4:I00 W0:I00 W12:I01 W12:I02 W12:I03 W12:I04,64,419.0,4.0,15.0,3.0,{3: 64},157.0,{'first_warp_mod4_0': 64}
