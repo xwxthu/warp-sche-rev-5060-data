@@ -24,12 +24,12 @@
 
 ## 字段说明
 
-- `field0`、`field1`、`field4`、`field8`、`field12`、`field17`：本项目对 SM120 指令 control-word byte5 数值的局部标签。例如 `field4` 表示把目标 byte5 改成数值 4。它们不是 NVIDIA 官方术语。
+- `field0`、`field1`、`field4`、`field8`、`field12`、`field17`：历史文件名中的局部标签，正文报告不再用它们解释结果。它们表示 control word bits 41..45（byte5 的 bit1..5）的 5-bit 原始值；按本次分析可读作 `bit45=NoYield`、`bits41..44=Stall counter`。例如 `field4` 等价于 `NoYield=0, Stall=4`，不是把整个 byte5 写成十进制 4。
 - `WAIT1`、`WAIT4` 等：CUDA 12.8 反汇编工具在某些 patched 指令后显示的 control annotation。本目录只记录工具显示和实测结果，不声明官方语义。
 - `I00`、`I01`：第 0、第 1 个可观察 CLOCK 采样点，来自 `CS2R.32 ..., SR_CLOCKLO`。
 - `F00`：紧随 `I00` 的独立 `IADD3` filler，也是 Figure 4(b/c) 风格实验中被称为“第二条指令”的 patch 目标。
 - `clock`：原始 `SR_CLOCKLO` 读数。
-- `delta_from_trial_min`：同一 trial 中所有活跃 warp CLOCK 读数的最小值归零后的差值。
+- `delta_from_trial_min`：同一 trial 中所有活跃 warp CLOCK 读数的最小值归零后的差值，用于给多 warp CLOCK 采样事件排序；它不是某两条指令之间的间隔。
 - `active_warps`：该 run 中记录 CLOCK 的 warp 集合。
 - `dominant_first4`：64 次或指定次数 trial 中最常见的前四个 CLOCK 事件序列。
 
@@ -42,7 +42,7 @@
 
 ## 已知数据缺口
 
-- W129 Figure 4(a) raw all-zero 版本有 runtime 和 raw-byte patch-scope 证据，但 CUDA 12.8 不能完整反汇编 patched `field0` IADD3 filler，因此 opcode/body 等价不能闭合。
+- W129 Figure 4(a) raw all-zero 版本有 runtime 和 raw-byte patch-scope 证据，但 CUDA 12.8 不能完整反汇编 patched `NoYield=0, Stall=0` IADD3 filler，因此 opcode/body 等价不能闭合。
 - 归档没有比现有 CSV 更细的“每 cycle issue 的真实硬件事件”数据；所有 timeline 均由 lane-0 `SR_CLOCKLO` 采样重构。
 - W141/W142 的完整 cubin 二进制、launcher binary 和运行脚本副本未复制进本归档；归档保留关键 kernel 源、patch JSON、run log、timeline CSV 和完整 nvdisasm 文本。原始 cubin、launcher 和运行脚本仍在各 `experiments_fresh/...` 目录中。
 - 旧 supervisor 报告全文和评审文本不作为本归档的实验数据输入，未保留在主数据目录；来源路径只记录在 `provenance/provenance.zh.md`。
